@@ -4,6 +4,18 @@
 
 Code is written in C/C++ and released under the MIT license.
 
+## [ColorBee](colorbee/)
+
+ColorBee searches for a proper coloring with as few colors as possible.
+It reads an ASCII DIMACS graph and returns a feasible solution in JSON without proving optimality.
+
+```sh
+make -C colorbee
+colorbee/colorbee graph.dimacs --time 10 --seed 42 --threads 4
+```
+
+Use `colorbee/colorbee --help` for search options.
+
 ## Classic Graph Coloring
 
 ```
